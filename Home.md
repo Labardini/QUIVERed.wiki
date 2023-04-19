@@ -11,6 +11,7 @@
 * enter scalars as coefficients for paths appearing in relations
 
 ### Next features to be implemented
+* create user's manual
 * delete vertices
 * draw loops
 * form relations with coefficients
@@ -22,3 +23,4 @@
 * compute Hochschild cohomology groups
 * determine associative deformations of the path algebra
 * interface to GAP/QPA
+* implement mutations of representations
