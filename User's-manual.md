@@ -7,9 +7,10 @@
 ### Drawing quivers
 
 * **vertices**  
-  double-click on the canvas to create a new vertex
+  - **create** a vertex by double-clicking on the canvas
 * **arrows**  
-  select the source vertex with a single click and the target vertex with a single click to create a new arrow
+  - **create** an arrow by selecting the source vertex with a single click and then the target vertex with a single click
+  - **delete** an arrow by selecting the arrow with a single click and press <kbd>Del</kbd>
 
 ### Forming relations
 
