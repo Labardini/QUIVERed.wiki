@@ -2,7 +2,7 @@
 
 ### Start
 
-* after starting the program, choose whether to read paths from right to left, or from left to right
+After starting the program, choose whether to read paths from right to left (as for composition of functions), or from left to right.
 
 ### Drawing quivers
 
