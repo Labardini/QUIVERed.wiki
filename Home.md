@@ -1,6 +1,6 @@
 # Welcome to the ReductionSystemsApp wiki!
 
-We are developing a cross-platform visual applet for reduction systems for quivers with relations. This may be used as an efficient tool to study deformations of path algebras of quivers with relations / finitely generated algebras.
+We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel Labardini Fragoso](https://www.matem.unam.mx/~labardini/)) are developing a cross-platform visual applet for reduction systems for quivers with relations. This may be used as an efficient tool to study deformations of path algebras of quivers with relations / finitely generated algebras.
 
 ### Features implemented
 
