@@ -22,3 +22,5 @@ The first step to form relations is to record a path. To do so, select the <i>Re
   Record a path by clicking on (composable) arrows, one by one, and pressing <kbd>Enter</kbd>. The recorded path will appear in a list on the right.
 
 The second step is to form relations, by selecting recorded paths and passing them to the lower list by pressing the <kbd>>></kbd> button.
+
+*The manual will be continued as the functionality of the app is extended.*
