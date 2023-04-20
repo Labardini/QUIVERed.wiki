@@ -2,7 +2,9 @@
 
 ### Start
 
-After starting the program, choose whether to read paths from right to left (as for composition of functions), or from left to right.
+After starting the program, choose whether to read paths from right to left (as for composition of functions), or from left to right:
+* **left to right** means $\cdot \stackrel{a}{\to} \cdot \stackrel{b}{\to} \cdot$ is read as $ab$
+* **right to left** means $\cdot \stackrel{a}{\to} \cdot \stackrel{b}{\to} \cdot$ is read as $ba$
 
 ### Drawing quivers
 
