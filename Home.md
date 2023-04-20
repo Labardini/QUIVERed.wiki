@@ -13,11 +13,10 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 * enter scalars as coefficients for paths appearing in relations
 
 ### Next features to be implemented
-* create user's manual
 * delete vertices
 * draw loops
 * form relations with coefficients
-* implement reductions
+* implement reductions and check the diamond condition
 
 ### Future features
 
