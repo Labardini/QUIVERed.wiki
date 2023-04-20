@@ -1,8 +1,6 @@
 # Welcome to the ReductionSystemsApp wiki!
 
-We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel Labardini Fragoso](https://www.matem.unam.mx/~labardini/)) are developing a cross-platform visual applet for reduction systems for quivers with relations. This may be used as an efficient tool to study deformations of path algebras of quivers with relations / finitely generated algebras.
-
-This may be used to study deformations of associative algebras arising in representation theory, algebraic geometry, singularity theory and mathematical physics.
+We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel Labardini Fragoso](https://www.matem.unam.mx/~labardini/)) are developing a visual cross-platform applet for reduction systems for quivers with relations. This may be used as an efficient tool to study deformations of path algebras of quivers with relations / finitely generated algebras, which naturally appear throughout representation theory, algebraic geometry, singularity theory and mathematical physics.
 
 ### Features implemented
 
@@ -22,8 +20,8 @@ This may be used to study deformations of associative algebras arising in repres
 
 ### Future features
 
-* compute a basis for the path algebra (if finite-dimensional)
-* compute Hochschild cohomology groups
-* determine associative deformations of the path algebra
-* interface to GAP/QPA
+* compute a basis for the quotient path algebra $\Bbbk Q / I$ (if finite-dimensional)
+* compute Hochschild cohomology groups $\mathrm{HH}^* (A, A)$
+* determine associative deformations of the quotient path algebra $\Bbbk Q / I$
+* interface to [GAP/QPA](https://folk.ntnu.no/oyvinso/QPA/qpa/doc/chap0.html)
 * implement mutations of representations
