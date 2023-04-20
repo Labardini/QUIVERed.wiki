@@ -3,8 +3,8 @@
 ### Start
 
 After starting the program, choose whether to read paths from right to left (as for composition of functions), or from left to right:
-* **left to right** means $\cdot \stackrel{a}{\to} \cdot \stackrel{b}{\to} \cdot$ is read as $ab$
-* **right to left** means $\cdot \stackrel{a}{\to} \cdot \stackrel{b}{\to} \cdot$ is read as $ba$
+* **left to right** means $\bullet \stackrel{a}{\longrightarrow} \bullet \stackrel{b}{\longrightarrow} \bullet$ is read as $ab$
+* **right to left** means $\bullet \stackrel{a}{\longrightarrow} \bullet \stackrel{b}{\longrightarrow} \bullet$ is read as $ba$
 
 ### Drawing quivers
 
@@ -21,4 +21,4 @@ The first step to form relations is to record a path. To do so, select the <i>Re
 * **recording a path**  
   Record a path by clicking on (composable) arrows, one by one, and pressing <kbd>Enter</kbd>. The recorded path will appear in a list on the right.
 
-The second step is to form relations, by selecting recorded paths.
+The second step is to form relations, by selecting recorded paths and passing them to the lower list by pressing the <kbd>>></kbd> button.
