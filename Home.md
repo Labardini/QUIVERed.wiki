@@ -16,12 +16,12 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 * delete vertices
 * draw loops
 * form relations with coefficients
-* implement reductions and check the diamond condition
+* implement reduction systems and check the diamond condition
 
 ### Future features
 
 * compute a basis for the quotient path algebra $A = \Bbbk Q / I$ (if finite-dimensional)
-* compute Hochschild cohomology groups $\mathrm{HH}^* (A, A)$
+* compute Hochschild cohomology groups $\mathrm{HH}^* (A, A)$ (via reduction systems)
 * determine associative deformations of the quotient path algebra $\Bbbk Q / I$
 * interface/export to [GAP/QPA](https://folk.ntnu.no/oyvinso/QPA/qpa/doc/chap0.html)
 * implement mutations of representations
