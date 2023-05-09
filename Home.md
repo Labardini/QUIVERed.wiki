@@ -20,8 +20,8 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 
 ### Future features
 
-* compute a basis for the quotient path algebra $\Bbbk Q / I$ (if finite-dimensional)
+* compute a basis for the quotient path algebra $A = \Bbbk Q / I$ (if finite-dimensional)
 * compute Hochschild cohomology groups $\mathrm{HH}^* (A, A)$
 * determine associative deformations of the quotient path algebra $\Bbbk Q / I$
-* interface to [GAP/QPA](https://folk.ntnu.no/oyvinso/QPA/qpa/doc/chap0.html)
+* interface/export to [GAP/QPA](https://folk.ntnu.no/oyvinso/QPA/qpa/doc/chap0.html)
 * implement mutations of representations
