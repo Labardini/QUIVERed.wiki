@@ -16,7 +16,7 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 * delete vertices
 * draw loops
 * form relations with coefficients
-* implement reduction systems and check the diamond condition
+* create reduction systems and check the diamond condition
 
 ### Future features
 
