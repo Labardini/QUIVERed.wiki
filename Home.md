@@ -23,5 +23,5 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 * compute a basis for the quotient path algebra $A = \Bbbk Q / I$ (if finite-dimensional)
 * compute Hochschild cohomology groups $\mathrm{HH}^* (A, A)$ (via reduction systems)
 * determine associative deformations of the quotient path algebra $\Bbbk Q / I$
-* interface/export to [GAP/QPA](https://folk.ntnu.no/oyvinso/QPA/qpa/doc/chap0.html)
+* interface/export to [GAP/QPA](https://folk.ntnu.no/oyvinso/QPA/qpa/doc/chap0.html) to study further properties
 * implement mutations of representations
