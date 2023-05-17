@@ -4,7 +4,7 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 
 ### Features implemented
 
-* draw quivers (currently without loops)
+* draw quivers
 * drag vertices
 * choose whether to read paths from left to right, or from right to left
 * delete arrows (click on a single arrow press the <kbd>Delete</kbd> key)
@@ -14,7 +14,6 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 
 ### Next features to be implemented
 * delete vertices
-* draw loops
 * form relations with coefficients
 * create reduction systems and check the diamond condition
 
