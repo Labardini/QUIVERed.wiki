@@ -2,6 +2,8 @@
 
 We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel Labardini Fragoso](https://www.matem.unam.mx/~labardini/)) are developing a visual cross-platform applet for reduction systems for quivers with relations. This may be used as an efficient tool to study deformations of path algebras of quivers with relations / finitely generated algebras, which naturally appear throughout representation theory, algebraic geometry, singularity theory and mathematical physics.
 
+![ReductionSystemsApp](https://github.com/Labardini/ReductionSystemsApp/blob/main/reductionsystemsapp.gif)
+
 ### Features implemented
 
 * draw quivers
