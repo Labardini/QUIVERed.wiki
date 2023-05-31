@@ -12,10 +12,11 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 * delete arrows (click on a single arrow press the <kbd>Delete</kbd> key)
 * record paths by selecting composable arrows one-by-one (mouseclick) and hitting <kbd>Enter</kbd>
 * select paths to form relations
-* enter scalars as coefficients for paths appearing in relations
+
 
 ### Next features to be implemented
 * delete vertices
+* enter scalars as coefficients for paths appearing in relations
 * form relations with coefficients
 * create reduction systems and check the diamond condition
 
@@ -26,3 +27,4 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 * determine associative deformations of the quotient path algebra $\Bbbk Q / I$
 * interface/export to [GAP/QPA](https://folk.ntnu.no/oyvinso/QPA/qpa/doc/chap0.html) and [Magma](http://magma.maths.usyd.edu.au/magma/) to study further properties of the algebras
 * implement mutations of representations
+* make the app executable within a web browser
