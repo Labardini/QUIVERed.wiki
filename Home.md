@@ -16,7 +16,7 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 
 ### Next features to be implemented
 * delete vertices
-* enter scalars as coefficients for paths appearing in relations
+* record lazy paths to be used in relations
 * form relations with coefficients
 * create reduction systems and check the diamond condition
 
