@@ -11,8 +11,8 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 * choose whether to read paths from left to right, or from right to left
 * delete arrows (click on a single arrow press the <kbd>Delete</kbd> key)
 * record paths by selecting composable arrows one-by-one (mouseclick) and hitting <kbd>Enter</kbd>
-* select paths to form relations
-
+* select paths with coefficients to form relations
+* delete selected paths
 
 ### Next features to be implemented
 * delete vertices
