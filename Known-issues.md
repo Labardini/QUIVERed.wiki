@@ -1,6 +1,6 @@
-### Bugs
+### Minor bugs
 
-- deletion of arrows via <kbd>Del</kbd> only works on Mac and only after moving the cursor a bit
+- deletion of arrows via <kbd>Del</kbd> key only works on Mac and only after moving the cursor a bit
 
 ### Improvements for user experience
 
