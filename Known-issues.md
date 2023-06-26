@@ -1,6 +1,6 @@
 ### Bugs
 
-- selected/highlighted path in form-relations-mode is still selected after switching to draw-quiver-mode and back, but not highlighted anymore
+- deletion of arrows via <keyboard>Del</keyboard> only works on Mac and only after moving the cursor a bit
 
 ### Improvements for user experience
 
