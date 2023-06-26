@@ -5,5 +5,7 @@
 
 ### Improvements for user experience
 
+- highlight recorded paths or paths used to form relations as they are selected
 - select multiple vertices / arrows for deletion
 - remove coordinate axes
+- create a window icon
