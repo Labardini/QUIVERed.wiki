@@ -24,6 +24,7 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 ### Future features
 
 * save/load quiver to/from external files
+* redesign graphical user interface using docks
 * compute a basis for the quotient path algebra $A = \Bbbk Q / I$ (if finite-dimensional)
 * compute Hochschild cohomology groups $\mathrm{HH}^* (A, A)$ (via reduction systems)
 * determine associative deformations of the quotient path algebra $\Bbbk Q / I$
