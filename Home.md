@@ -17,6 +17,7 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 ### Next features to be implemented
 * delete vertices
 * record lazy paths to be used in relations
+* highlight selected paths in quiver
 * form relations with coefficients
 * create reduction systems and check the diamond condition
 
