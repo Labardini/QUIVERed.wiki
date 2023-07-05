@@ -17,17 +17,22 @@ We ([Severin Barmeier](https://sites.google.com/view/severin-barmeier), [Daniel 
 ### Next features to be implemented
 * delete vertices
 * record lazy paths to be used in relations
-* highlight selected paths in quiver
 * form relations with coefficients
 * create reduction systems and check the diamond condition
 
 ### Future features
 
-* save/load quiver to/from external files
-* redesign graphical user interface using docks
 * compute a basis for the quotient path algebra $A = \Bbbk Q / I$ (if finite-dimensional)
 * compute Hochschild cohomology groups $\mathrm{HH}^* (A, A)$ (via reduction systems)
 * determine associative deformations of the quotient path algebra $\Bbbk Q / I$
 * interface/export to [GAP/QPA](https://folk.ntnu.no/oyvinso/QPA/qpa/doc/chap0.html) and [Magma](http://magma.maths.usyd.edu.au/magma/) to study further properties of the algebras
 * implement mutations of representations
 * make the app executable within a web browser
+
+### Improvements for user experience
+
+* highlight recorded paths or paths used to form relations as they are selected
+* redesign parts of graphical user interface using docks for easy rescaling/rearranging of elements
+* save/load quiver to/from external files
+* select multiple vertices / arrows for deletion
+* create a window icon
